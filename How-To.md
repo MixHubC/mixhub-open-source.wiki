@@ -57,7 +57,7 @@ This should cover the basics of getting the environment set up for Jooby to run 
 		1) Simply open the project in Eclipse like stated above.
 		2) Press run, navigate to the main class and run it.
 		
-	5) Hopefully by now this bad boy is running. Navigate to http://localhost:8080/ to verify that.
+	+ Hopefully by now this bad boy is running. Navigate to http://localhost:8080/ to verify that.
 
 * NOT BUILDING OR NOT RUNNING?
 	- Try running "mvn eclipse:clean".
