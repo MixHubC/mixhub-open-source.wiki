@@ -1,4 +1,4 @@
-Jooby Setup How To - Last Modified 03/25/2017
+Jooby Setup How To - Last Modified 03/26/2017
 
 This should cover the basics of getting the environment set up for Jooby to run (Note: This was created for Windows, Linux/Mac process should be similar if not exactly the same).
 
