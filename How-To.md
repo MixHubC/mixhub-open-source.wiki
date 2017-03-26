@@ -49,12 +49,11 @@ This should cover the basics of getting the environment set up for Jooby to run 
 
 	-- There are 2 ways to run Jooby. One is through Maven. The other is through Eclipse/Java with a main class. --
 
-	Option A - Maven) This is used for development purposes, it detects changes made by Eclipse and hotswaps the classes to allow changes without restarting.
+	+ Option A - Maven) This is used for development purposes, it detects changes made by Eclipse and hotswaps the classes to allow changes without restarting.
 		1) Simply open the mixhub git directory in CMD.exe (cd C:/whatever/path/to/mixhub)
 		2) Type "mvn jooby:run".
 
-	Option B - Eclipse/Java) This is used for production purposes, it executes like a normal JSE program would. It requires a public static main function and class.
-		+ Cool fact: This allows us to deploy the entire web app as a single jar!
+	+ Option B - Eclipse/Java) This is used for production purposes, it executes like a normal JSE program would. It requires a public static main function and class.
 		1) Simply open the project in Eclipse like stated above.
 		2) Press run, navigate to the main class and run it.
 		
