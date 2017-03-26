@@ -4,7 +4,7 @@ This should cover the basics of getting the environment set up for Jooby to run 
 
 
 * Github - https://github.com/themixhub/mixhub-open-source
-	0) Make sure you've forked the Github Repo on your Github account
+	1) Make sure you've forked the Github Repo on your Github account
 * Git Bash (Or another git client) - https://git-scm.com/downloads
 	1) Download & Install.
 	2) Create a folder as the home directory of the git project.
